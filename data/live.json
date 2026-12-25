@@ -1,10 +1,10 @@
 {
-    "sp500": 7378.44,
-    "ma200": 7388.06,
-    "vix": 17.35,
-    "spread": 358,
+    "sp500": 7430.93,
+    "ma200": 7391.33,
+    "vix": 15.68,
+    "spread": 355,
     "sos": 0.0,
     "at50": NaN,
-    "stable_days": 3,
-    "last_updated": "2026-12-24 01:30:52 UTC"
+    "stable_days": 1,
+    "last_updated": "2026-12-25 01:23:15 UTC"
 }
